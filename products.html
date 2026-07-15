@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forever Living | Products</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="brand">Forever Living</div>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a id="admin-nav-link" href="admin.html" class="hidden">Admin</a>
+        </div>
+        <div class="account-panel">
+          <span id="account-status">Guest</span>
+          <button id="account-toggle" class="secondary-action">Login</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section-heading">
+        <h2>Featured products</h2>
+        <p>Explore natural wellness products that reflect the Forever Living philosophy.</p>
+      </section>
+
+      <section class="products-grid" data-products-container></section>
+
+      <section class="admin-card cart-card">
+        <h3>Your cart</h3>
+        <div id="cart-items"></div>
+        <button id="buy-now" type="button">Buy now</button>
+        <div class="status" id="cart-status" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Forever Living Products • Built around quality, wellness, and trust.</p>
+    </footer>
+
+    <div id="auth-modal" class="modal hidden">
+      <div class="modal-content">
+        <h3 id="auth-title">Login</h3>
+        <p id="auth-subtitle">Welcome back. Sign in to continue.</p>
+        <form id="auth-form" class="auth-form-grid">
+          <input id="auth-username" placeholder="Username" required />
+          <input id="auth-password" type="password" placeholder="Password" required />
+          <input id="auth-name" class="hidden" placeholder="Full name" />
+          <input id="auth-email" class="hidden" placeholder="Email" />
+          <div class="auth-actions">
+            <button type="submit">Continue</button>
+            <button type="button" id="switch-auth-mode" class="secondary-action">Create account</button>
+          </div>
+        </form>
+        <button id="close-auth" class="secondary-action">Close</button>
+      </div>
+    </div>
+
+    <script src="storage.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

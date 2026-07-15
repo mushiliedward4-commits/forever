@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forever Living | Admin</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="brand">Forever Living</div>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a id="admin-nav-link" href="admin.html" class="hidden">Admin</a>
+        </div>
+        <div class="account-panel">
+          <span id="account-status">Guest</span>
+          <button id="account-toggle" class="secondary-action">Login</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="section-heading">
+        <h2>Admin panel</h2>
+        <p>Add new products quickly. The form stores your entries in the browser for a simple demo experience.</p>
+      </section>
+
+      <section class="admin-card">
+        <form id="product-form">
+          <input id="product-id" type="hidden" />
+
+          <label for="product-name">Product name</label>
+          <input id="product-name" name="product-name" placeholder="Enter product name" required />
+
+          <label for="product-description">Short description</label>
+          <textarea id="product-description" name="product-description" rows="3" placeholder="Describe the product" required></textarea>
+
+          <label for="product-benefits">Benefits</label>
+          <textarea id="product-benefits" name="product-benefits" rows="3" placeholder="What does it help with?" required></textarea>
+
+          <label for="image-url">Image URL</label>
+          <input id="image-url" name="image-url" placeholder="https://example.com/image.png" />
+
+          <label for="image-upload">Upload image from your computer</label>
+          <input id="image-upload" name="image-upload" type="file" accept="image/*" />
+
+          <button type="submit">Save product</button>
+          <button type="button" id="cancel-edit" class="secondary-action">Cancel edit</button>
+          <div class="status" aria-live="polite"></div>
+        </form>
+      </section>
+
+      <section class="admin-card">
+        <h3>Existing products</h3>
+        <div id="admin-products-list"></div>
+      </section>
+
+      <section class="admin-card">
+        <h3>WhatsApp settings</h3>
+        <label for="whatsapp-number">Phone number</label>
+        <input id="whatsapp-number" placeholder="e.g. 27612345678" />
+        <label for="whatsapp-message">Default message</label>
+        <textarea id="whatsapp-message" rows="3" placeholder="Message to send when buying"></textarea>
+        <button id="save-settings" type="button">Save settings</button>
+        <div class="status" id="settings-status" aria-live="polite"></div>
+      </section>
+
+      <section class="admin-card">
+        <h3>Recent activity</h3>
+        <div id="activity-log"></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>Admin page for product management • Easy to extend to a real database later.</p>
+    </footer>
+
+    <div id="auth-modal" class="modal hidden">
+      <div class="modal-content">
+        <h3 id="auth-title">Login</h3>
+        <p id="auth-subtitle">Welcome back. Sign in to continue.</p>
+        <form id="auth-form" class="auth-form-grid">
+          <input id="auth-username" placeholder="Username" required />
+          <input id="auth-password" type="password" placeholder="Password" required />
+          <input id="auth-name" class="hidden" placeholder="Full name" />
+          <input id="auth-email" class="hidden" placeholder="Email" />
+          <div class="auth-actions">
+            <button type="submit">Continue</button>
+            <button type="button" id="switch-auth-mode" class="secondary-action">Create account</button>
+          </div>
+        </form>
+        <button id="close-auth" class="secondary-action">Close</button>
+      </div>
+    </div>
+
+    <script src="storage.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>

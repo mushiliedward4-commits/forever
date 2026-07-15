@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Forever Living | Home</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header>
+      <nav>
+        <div class="brand">Forever Living</div>
+        <div class="nav-links">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a id="admin-nav-link" href="admin.html" class="hidden">Admin</a>
+        </div>
+        <div class="account-panel">
+          <span id="account-status">Guest</span>
+          <button id="account-toggle" class="secondary-action">Login</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div>
+          <span class="badge">46+ years of wellness innovation</span>
+          <h1>Forever Living Products brings natural wellness to life.</h1>
+          <p>Forever Living Products has built a trusted reputation around Aloe Vera and a vertically integrated model that supports quality, consistency, and organic integrity from cultivation to finished products.</p>
+          <p>With a strong focus on health, nutrition, and personal growth, the company offers an opportunity for independent distributors to share natural products and build a meaningful business in a fast-growing wellness market.</p>
+          <a class="cta" href="products.html">Explore products</a>
+        </div>
+
+        <div class="hero-card">
+          <h3>Why people connect with Forever</h3>
+          <ul>
+            <li>Natural and organic product range built around Aloe Vera</li>
+            <li>Direct, personal distribution model with strong community support</li>
+            <li>Opportunity to grow in a huge health and wellness market</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section-heading">
+        <h2>What makes the brand special</h2>
+        <p>A company built on quality, wellness, and a personal business opportunity.</p>
+      </section>
+
+      <section class="grid">
+        <article class="card">
+          <h3>Trusted legacy</h3>
+          <p>With more than 46 years in operation, Forever Living has created a strong foundation for long-term growth and consumer confidence.</p>
+        </article>
+
+        <article class="card">
+          <h3>Natural ingredients</h3>
+          <p>Aloe Vera is at the center of the brand, supporting wellness from the inside and outside.</p>
+        </article>
+
+        <article class="card">
+          <h3>Business potential</h3>
+          <p>Distributors can build a personal business around a proven model and a market that continues to expand.</p>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <p>Forever Living Products • Natural wellness, meaningful opportunity.</p>
+    </footer>
+
+    <div id="auth-modal" class="modal hidden">
+      <div class="modal-content">
+        <h3 id="auth-title">Login</h3>
+        <p id="auth-subtitle">Welcome back. Sign in to continue.</p>
+        <form id="auth-form" class="auth-form-grid">
+          <input id="auth-username" placeholder="Username" required />
+          <input id="auth-password" type="password" placeholder="Password" required />
+          <input id="auth-name" class="hidden" placeholder="Full name" />
+          <input id="auth-email" class="hidden" placeholder="Email" />
+          <div class="auth-actions">
+            <button type="submit">Continue</button>
+            <button type="button" id="switch-auth-mode" class="secondary-action">Create account</button>
+          </div>
+        </form>
+        <button id="close-auth" class="secondary-action">Close</button>
+      </div>
+    </div>
+
+    <script src="storage.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
